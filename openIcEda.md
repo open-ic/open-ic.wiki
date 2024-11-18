@@ -1,8 +1,6 @@
 # ccc: 有哪些開源的 IC 設計工具？
 
-* https://chatgpt.com/c/673a8d83-06f0-8012-9bd9-ebf616f8f433
-
-ChatGPT:
+ChatGPT: https://chatgpt.com/c/673a8d83-06f0-8012-9bd9-ebf616f8f433
 
 以下是一些常見的開源 IC 設計工具，涵蓋從硬體描述語言 (HDL) 開發到佈局布線的多個設計階段：
 
