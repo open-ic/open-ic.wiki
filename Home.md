@@ -5,4 +5,5 @@
 * [ICarus Verilog](icarus)
 * [Verilator](verilator)
 * [YosysHQ](yosishq)
+* [pulp](pulp)
 * [參考文獻](reference)
