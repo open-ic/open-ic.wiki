@@ -13,40 +13,40 @@ ChatGPT:
    - 功能：高效能 Verilog/SystemVerilog 模擬器。
    - 特點：將 HDL 轉換為 C++/SystemC 程式碼，適合用於快速模擬和驗證。
    
-2. **[Icarus Verilog](http://iverilog.icarus.com/)**
+2. **[Icarus Verilog](https://github.com/steveicarus/iverilog)**
    - 功能：Verilog 編譯器與模擬器。
    - 特點：支持 Verilog-2005，適用於小型設計和教育用途。
 
-3. **[GHDL](https://ghdl.github.io/)**
+3. **[GHDL](https://github.com/ghdl/ghdl)**
    - 功能：VHDL 模擬器。
    - 特點：支持 IEEE 標準的 VHDL，並可以與其他工具（如 GTKWave）配合使用。
 
 ---
 
 ### **視覺化與波形查看**
-1. **[GTKWave](http://gtkwave.sourceforge.net/)**
+1. **[GTKWave](https://gtkwave.sourceforge.net/)**
    - 功能：波形查看工具。
    - 特點：支持多種格式（VCD、LXT、FST 等），可用於模擬結果的分析。
 
 ---
 
 ### **綜合 (Synthesis) 工具**
-1. **[Yosys](https://yosyshq.net/yosys/)**
+1. **[Yosys](https://github.com/YosysHQ/yosys)**
    - 功能：開源綜合工具。
    - 特點：支持 Verilog RTL 綜合，可用於生成比特流或進一步佈局布線。
 
-2. **[SymbiFlow](https://symbiflow.github.io/)**
+2. **[SymbiFlow](https://github.com/symbiflow)**
    - 功能：開源 FPGA 設計工具。
    - 特點：支持多種 FPGA 平台（如 Xilinx、Lattice）。
 
 ---
 
 ### **佈局與布線 (Place and Route)**
-1. **[OpenROAD](https://theopenroadproject.org/)**
+1. **[OpenROAD](https://github.com/the-openroad-project)**
    - 功能：從 RTL 到 GDSII 的自動化設計流程。
    - 特點：提供綜合、佈局、布線以及優化的一站式解決方案。
 
-2. **[QFlow](http://opencircuitdesign.com/qflow/)**
+2. **[QFlow](https://github.com/RTimothyEdwards/qflow)**
    - 功能：ASIC 設計流程工具。
    - 特點：整合綜合、佈局、布線以及 DRC/LVS。
 
